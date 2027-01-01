@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img width="100%" src="readme-art/dawn.svg" alt="Parajet for Windows — Original Loggy3 and up to four boxes in one dashboard">
 
