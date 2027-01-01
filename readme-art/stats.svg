@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 258" width="960" height="258">
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.entry{animation:sum 8s ease-in-out infinite}@keyframes sum{0%,100%{opacity:1}8%{opacity:.52;transform:translateY(3px)}17%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="crop"><rect width="960" height="258" rx="22"/></clipPath>
+<radialGradient id="sky" cx="80%" cy="110%" r="84%"><stop stop-color="#ffd8ac"/><stop offset=".22" stop-color="#eb988b"/><stop offset=".47" stop-color="#4056ce"/><stop offset=".84" stop-color="#112247"/><stop offset="1" stop-color="#091226"/></radialGradient>
+<linearGradient id="bg"><stop stop-color="#0a1325"/><stop offset="1" stop-color="#132442"/></linearGradient>
+</defs>
+<g clip-path="url(#crop)"><rect width="960" height="258" fill="url(#bg)"/>
+<text x="44" y="52" font-size="15" fill="#93baff" font-weight="600" letter-spacing="2.4">03   /   SESSION STATS</text><text x="42" y="108" font-size="39" fill="#f7f9ff" font-weight="650" letter-spacing="-1.4">See the split.</text><text x="44" y="151" font-size="19" fill="#b4c1d8" font-weight="400" >Compare reported earnings by profile</text><text x="44" y="180" font-size="19" fill="#b4c1d8" font-weight="400" >and check the combined total. Track</text><text x="44" y="209" font-size="19" fill="#b4c1d8" font-weight="400" >CPU and memory use for each box.</text><text x="539" y="43" font-size="15" fill="#93baff" font-weight="600" letter-spacing="2.4">SAMPLE EARNINGS</text><path d="M539 174H908" stroke="#456087"/><g style="animation-delay:0.0s" class="entry"><text x="539" y="80" font-size="21" fill="#f7f9ff" font-weight="400" >Original</text><text x="908" y="80" font-size="21" fill="#f7f9ff" font-weight="600" text-anchor="end">$12.50</text></g><g style="animation-delay:0.4s" class="entry"><text x="539" y="116" font-size="21" fill="#f7f9ff" font-weight="400" >Box 01</text><text x="908" y="116" font-size="21" fill="#f7f9ff" font-weight="600" text-anchor="end">$8.25</text></g><g style="animation-delay:0.8s" class="entry"><text x="539" y="152" font-size="21" fill="#f7f9ff" font-weight="400" >Box 02</text><text x="908" y="152" font-size="21" fill="#f7f9ff" font-weight="600" text-anchor="end">$6.75</text></g><g style="animation-delay:1.2000000000000002s" class="entry"><text x="539" y="213" font-size="21" fill="#f7f9ff" font-weight="600" >Total</text><text x="908" y="213" font-size="24" fill="#73e3cb" font-weight="600" text-anchor="end">$27.50</text></g></g></svg>
