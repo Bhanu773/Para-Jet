@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350">
+<style>
+text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:white}
+.plane{animation:fly 4s ease-in-out infinite}
+.trail{animation:dash 1.2s linear infinite}
+.stars{animation:shine 3s ease-in-out infinite}
+@keyframes fly{50%{transform:translate(10px,-10px)}}
+@keyframes dash{to{stroke-dashoffset:-40}}
+@keyframes shine{50%{opacity:.38}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="edge"><rect width="960" height="350" rx="20"/></clipPath>
+<g clip-path="url(#edge)">
+<rect width="960" height="350" fill="#091434"/>
+<defs>
+<radialGradient id="sky" cx="76%" cy="78%" r="95%">
+<stop stop-color="#ffcb99"/><stop offset=".19" stop-color="#bd85b3"/><stop offset=".45" stop-color="#345ccc"/><stop offset="1" stop-color="#071332"/>
+</radialGradient></defs>
+<rect width="960" height="350" fill="url(#sky)"/>
+<g fill="white" class="stars"><circle cx="331" cy="38" r="1"/><circle cx="666" cy="12" r="0.6"/><circle cx="840" cy="137" r="0.6"/><circle cx="374" cy="149" r="0.6"/><circle cx="931" cy="129" r="0.6"/><circle cx="38" cy="22" r="1"/><circle cx="428" cy="17" r="0.6"/><circle cx="92" cy="141" r="1"/><circle cx="60" cy="144" r="0.6"/><circle cx="228" cy="161" r="1.4"/><circle cx="596" cy="15" r="1.4"/><circle cx="599" cy="101" r="0.6"/><circle cx="226" cy="11" r="1.4"/><circle cx="879" cy="34" r="1"/><circle cx="429" cy="36" r="1.4"/><circle cx="120" cy="146" r="1"/><circle cx="573" cy="174" r="0.6"/><circle cx="105" cy="148" r="1.4"/><circle cx="654" cy="48" r="1"/><circle cx="99" cy="140" r="1.4"/><circle cx="64" cy="144" r="0.6"/><circle cx="633" cy="52" r="1"/><circle cx="696" cy="136" r="1"/><circle cx="795" cy="80" r="1"/><circle cx="599" cy="116" r="1"/><circle cx="306" cy="63" r="0.6"/><circle cx="715" cy="62" r="0.6"/><circle cx="588" cy="76" r="1.4"/><circle cx="506" cy="87" r="1.4"/><circle cx="459" cy="73" r="1.4"/><circle cx="74" cy="30" r="1.4"/><circle cx="428" cy="42" r="1"/><circle cx="155" cy="125" r="1"/><circle cx="40" cy="171" r="0.6"/><circle cx="782" cy="142" r="1.4"/><circle cx="808" cy="80" r="1"/><circle cx="711" cy="89" r="1.4"/><circle cx="508" cy="148" r="1"/><circle cx="70" cy="23" r="1"/><circle cx="485" cy="178" r="1.4"/><circle cx="66" cy="15" r="1.4"/><circle cx="718" cy="79" r="1.4"/><circle cx="591" cy="174" r="1"/><circle cx="291" cy="183" r="1"/><circle cx="908" cy="171" r="1"/><circle cx="23" cy="118" r="1"/><circle cx="172" cy="156" r="0.6"/><circle cx="505" cy="15" r="0.6"/><circle cx="786" cy="73" r="0.6"/><circle cx="756" cy="63" r="1"/><circle cx="400" cy="127" r="0.6"/><circle cx="170" cy="114" r="1"/><circle cx="562" cy="71" r="0.6"/><circle cx="838" cy="110" r="1.4"/><circle cx="285" cy="180" r="1"/><circle cx="367" cy="174" r="1"/><circle cx="236" cy="38" r="0.6"/><circle cx="180" cy="38" r="0.6"/><circle cx="674" cy="59" r="0.6"/><circle cx="496" cy="150" r="0.6"/><circle cx="269" cy="72" r="0.6"/><circle cx="149" cy="107" r="1.4"/><circle cx="378" cy="156" r="1.4"/><circle cx="326" cy="32" r="1.4"/><circle cx="879" cy="131" r="1.4"/><circle cx="670" cy="173" r="1.4"/><circle cx="55" cy="116" r="1.4"/><circle cx="817" cy="143" r="1"/><circle cx="407" cy="102" r="1"/><circle cx="106" cy="123" r="1.4"/><circle cx="410" cy="15" r="0.6"/><circle cx="68" cy="53" r="1"/><circle cx="166" cy="28" r="1"/><circle cx="615" cy="13" r="0.6"/><circle cx="0" cy="145" r="0.6"/><circle cx="549" cy="25" r="1"/><circle cx="628" cy="6" r="0.6"/><circle cx="895" cy="53" r="1.4"/><circle cx="385" cy="38" r="1.4"/><circle cx="258" cy="88" r="1.4"/><circle cx="372" cy="121" r="0.6"/><circle cx="118" cy="124" r="1"/><circle cx="491" cy="123" r="1"/><circle cx="87" cy="36" r="0.6"/><circle cx="767" cy="87" r="1.4"/><circle cx="271" cy="122" r="1.4"/><circle cx="165" cy="132" r="0.6"/><circle cx="210" cy="135" r="1"/></g>
+<circle cx="731" cy="248" r="43" fill="#fff5c5"/>
+<polygon fill="#747ed1" points="0,350 0,246 24,238 48,270 72,256 96,242 120,253 144,270 168,260 192,247 216,259 240,251 264,269 288,258 312,251 336,249 360,252 384,262 408,251 432,249 456,270 480,268 504,259 528,238 552,238 576,254 600,267 624,253 648,249 672,259 696,265 720,259 744,260 768,242 792,251 816,243 840,251 864,267 888,249 912,258 936,250 960,267 960,350"/><polygon fill="#3849a1" points="0,350 0,263 24,293 48,285 72,268 96,270 120,287 144,275 168,293 192,274 216,290 240,284 264,268 288,288 312,292 336,288 360,268 384,273 408,273 432,271 456,264 480,272 504,292 528,272 552,293 576,285 600,272 624,271 648,264 672,263 696,269 720,296 744,271 768,290 792,275 816,276 840,264 864,279 888,276 912,281 936,295 960,278 960,350"/><polygon fill="#1d3074" points="0,350 0,306 24,302 48,312 72,294 96,289 120,308 144,315 168,319 192,312 216,318 240,294 264,295 288,319 312,318 336,287 360,314 384,297 408,286 432,295 456,297 480,295 504,316 528,293 552,289 576,306 600,319 624,319 648,316 672,292 696,289 720,301 744,298 768,303 792,288 816,292 840,318 864,314 888,287 912,290 936,314 960,306 960,350"/><polygon fill="#0a1740" points="0,350 0,342 24,342 48,322 72,327 96,338 120,342 144,340 168,342 192,325 216,343 240,326 264,322 288,338 312,318 336,336 360,317 384,335 408,338 432,330 456,314 480,325 504,337 528,314 552,323 576,329 600,317 624,319 648,333 672,319 696,326 720,318 744,339 768,324 792,316 816,335 840,341 864,320 888,324 912,320 936,337 960,342 960,350"/>
+<text x="52" y="63" font-size="15" letter-spacing="4" font-weight="700">FOR WINDOWS</text>
+<text x="46" y="149" font-size="96" font-weight="800" letter-spacing="-5">Parajet</text>
+<text x="52" y="194" font-size="23">Original Loggy3 and up to four boxes.</text>
+<text x="52" y="225" font-size="23">One dashboard.</text>
+<path class="trail" d="M394 270 Q460 176 561 176 T728 132" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 12"/>
+<g class="plane">
+<path fill="#fff" d="M708 86 881 39 775 116Z"/>
+<path fill="#315eff" d="M775 116 881 39 792 188Z"/>
+<path stroke="#548aff" stroke-width="12" stroke-linecap="round" d="M749 112l-33 25m49-8-19 15"/>
+</g>
+</g></svg>

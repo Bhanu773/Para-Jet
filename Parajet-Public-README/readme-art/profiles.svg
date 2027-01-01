@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 108">
+<style>
+text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:white}
+.lift{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="edge"><rect width="960" height="108" rx="20"/></clipPath>
+<g clip-path="url(#edge)">
+<rect width="960" height="108" fill="#091434"/>
+<text x="36" y="64" font-size="30" font-weight="700">Saved sessions</text><g transform="translate(420 54)"><g class="lift" style="animation-delay:-0.0s"><rect x="-50" y="-24" width="100" height="48" rx="14" fill="#345ff1"/><text y="7" text-anchor="middle" font-size="19">Original</text></g></g><g transform="translate(535 54)"><g class="lift" style="animation-delay:-0.45s"><rect x="-50" y="-24" width="100" height="48" rx="14" fill="#213971"/><text y="7" text-anchor="middle" font-size="19">Box 1</text></g></g><g transform="translate(650 54)"><g class="lift" style="animation-delay:-0.9s"><rect x="-50" y="-24" width="100" height="48" rx="14" fill="#213971"/><text y="7" text-anchor="middle" font-size="19">Box 2</text></g></g><g transform="translate(765 54)"><g class="lift" style="animation-delay:-1.35s"><rect x="-50" y="-24" width="100" height="48" rx="14" fill="#213971"/><text y="7" text-anchor="middle" font-size="19">Box 3</text></g></g><g transform="translate(880 54)"><g class="lift" style="animation-delay:-1.8s"><rect x="-50" y="-24" width="100" height="48" rx="14" fill="#213971"/><text y="7" text-anchor="middle" font-size="19">Box 4</text></g></g>
+</g></svg>
